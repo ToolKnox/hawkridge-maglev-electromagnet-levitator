@@ -77,6 +77,7 @@ Original project: MagLev-Project by xiaochutan123l, https://github.com/xiaochuta
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-maglev-electromagnet-levitator/bill-of-material.html) - click straight through to each part.
 - **Bill of Material:** [`docs/MagLev Electromagnet Levitator for Arduino - Bill of Material.pdf`](docs/MagLev%20Electromagnet%20Levitator%20for%20Arduino%20-%20Bill%20of%20Material.pdf) - every purchased part with quantity, notes and a shop link per row.
 - **Build Guide:** [`docs/MagLev Electromagnet Levitator for Arduino - Build Guide.pdf`](docs/MagLev%20Electromagnet%20Levitator%20for%20Arduino%20-%20Build%20Guide.pdf) - the guide above as a printable PDF.
 
